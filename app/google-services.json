@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "220973083976",
+    "project_id": "tareaaplicaciones-bdfff",
+    "storage_bucket": "tareaaplicaciones-bdfff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:220973083976:android:c5224b4a202370fd26977d",
+        "android_client_info": {
+          "package_name": "com.example.tareasaplicaciones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5FL_p3emkqE4eP-tCX2frnYbPbCeWNAU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
